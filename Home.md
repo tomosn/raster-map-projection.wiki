@@ -1,1 +1,0 @@
-![図1-1. 投影後矩形](https://raw.githubusercontent.com/tomosn/raster-map-projection/master/docs/1-north-pole-proj.png)
